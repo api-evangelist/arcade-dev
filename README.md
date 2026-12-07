@@ -80,8 +80,8 @@ Everything profiled for Arcade.dev is published on APIs.io rather than in this r
 - [arcade-dev LLM API](https://apis.io/apis/arcade-dev/arcade-dev-llm-api/) — The LLM API from arcade-dev — 1 operation(s) for llm.
 - [arcade-dev Operations API](https://apis.io/apis/arcade-dev/arcade-dev-operations-api/) — The Operations API from arcade-dev — 3 operation(s) for operations.
 - [arcade-dev Plugins API](https://apis.io/apis/arcade-dev/arcade-dev-plugins-api/) — The Plugins API from arcade-dev — 2 operation(s) for plugins.
-- [arcade-dev Tools API](https://apis.io/apis/arcade-dev/arcade-dev-tools-api/) — The Tools API from arcade-dev — 9 operation(s) for tools.
 - [Arcade.dev Admin API](https://apis.io/apis/arcade-dev/arcade-dev-admin-api/) — The Admin API from Arcade.dev, for admin.
+- [Arcade.dev Tools API](https://apis.io/apis/arcade-dev/arcade-dev-tools-api/) — Discover tools, inspect their authorization requirements, and execute them by name.
 
 ### Published properties
 
@@ -93,11 +93,17 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Arcade.dev Agentic Access](https://apis.io/agentic-access/arcade-dev/arcade-dev-agentic-access/)
 
-#### JSON Schema (5)
+#### JSON Schema (11)
 
 The data models the API reads and writes.
 
 - [Arcade Authorization](https://apis.io/schemas/arcade-dev/arcade-authorization/)
+- [schemas.AuthProviderCreateRequest](https://apis.io/schemas/arcade-dev/arcade-dev-schemas-auth-provider-create-request/)
+- [schemas.AuthProviderPatchRequest](https://apis.io/schemas/arcade-dev/arcade-dev-schemas-auth-provider-patch-request/)
+- [schemas.AuthProviderResponse](https://apis.io/schemas/arcade-dev/arcade-dev-schemas-auth-provider-response/)
+- [schemas.CreateWorkerRequest](https://apis.io/schemas/arcade-dev/arcade-dev-schemas-create-worker-request/)
+- [schemas.WorkerAuthorizeResponse](https://apis.io/schemas/arcade-dev/arcade-dev-schemas-worker-authorize-response/)
+- [schemas.WorkerResponse](https://apis.io/schemas/arcade-dev/arcade-dev-schemas-worker-response/)
 - [Arcade Hook](https://apis.io/schemas/arcade-dev/arcade-hook/)
 - [Arcade Tool](https://apis.io/schemas/arcade-dev/arcade-tool/)
 - [Arcade Tool Execution](https://apis.io/schemas/arcade-dev/arcade-tool-execution/)
