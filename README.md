@@ -74,7 +74,6 @@ Everything profiled for Arcade.dev is published on APIs.io rather than in this r
 
 ### APIs (8)
 
-- [arcade-dev Admin API](https://apis.io/apis/arcade-dev/arcade-dev-admin-api/) — The Admin API from arcade-dev — 14 operation(s) for admin.
 - [arcade-dev Authorization API](https://apis.io/apis/arcade-dev/arcade-dev-authorization-api/) — The Authorization API from arcade-dev — 4 operation(s) for authorization.
 - [arcade-dev Gateways API](https://apis.io/apis/arcade-dev/arcade-dev-gateways-api/) — The Gateways API from arcade-dev — 3 operation(s) for gateways.
 - [arcade-dev Hooks API](https://apis.io/apis/arcade-dev/arcade-dev-hooks-api/) — The Hooks API from arcade-dev — 3 operation(s) for hooks.
@@ -82,6 +81,7 @@ Everything profiled for Arcade.dev is published on APIs.io rather than in this r
 - [arcade-dev Operations API](https://apis.io/apis/arcade-dev/arcade-dev-operations-api/) — The Operations API from arcade-dev — 3 operation(s) for operations.
 - [arcade-dev Plugins API](https://apis.io/apis/arcade-dev/arcade-dev-plugins-api/) — The Plugins API from arcade-dev — 2 operation(s) for plugins.
 - [arcade-dev Tools API](https://apis.io/apis/arcade-dev/arcade-dev-tools-api/) — The Tools API from arcade-dev — 9 operation(s) for tools.
+- [Arcade.dev Admin API](https://apis.io/apis/arcade-dev/arcade-dev-admin-api/) — The Admin API from Arcade.dev, for admin.
 
 ### Published properties
 
@@ -91,7 +91,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Arcade Dev Agentic Access](https://apis.io/agentic-access/arcade-dev/arcade-dev-agentic-access/)
+- [Arcade.dev Agentic Access](https://apis.io/agentic-access/arcade-dev/arcade-dev-agentic-access/)
 
 #### JSON Schema (5)
 
@@ -176,30 +176,38 @@ Spectral rulesets for the provider's contracts.
 - [Arcade.dev — jsonschema rules](https://apis.io/rules/arcade-dev/arcade-dev-jsonschema-spectral-rules/)
 - [Arcade.dev API Rules](https://apis.io/rules/arcade-dev/arcade-dev-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Arcade Dev Authentication](https://apis.io/security/arcade-dev/arcade-dev-authentication/)
-- [Arcade Dev Domain Security](https://apis.io/security/arcade-dev/arcade-dev-domain-security/)
+- [Arcade.dev Authentication](https://apis.io/security/arcade-dev/arcade-dev-authentication/)
+- [Arcade.dev Domain Security](https://apis.io/security/arcade-dev/arcade-dev-domain-security/)
+- [Arcade.dev Vulnerability Disclosure](https://apis.io/security/arcade-dev/arcade-dev-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Arcade.dev Scopes](https://apis.io/scopes/arcade-dev/arcade-dev-scopes/)
+
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Arcade Dev Plans Pricing](https://apis.io/plans/arcade-dev/arcade-dev-plans-pricing/)
+- [Arcade.dev Plans Pricing](https://apis.io/plans/arcade-dev/arcade-dev-plans-pricing/)
+- [Arcade.dev Price Estimates](https://apis.io/plans/arcade-dev/arcade-dev-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Arcade Dev Rate Limits](https://apis.io/rate-limits/arcade-dev/arcade-dev-rate-limits/)
+- [Arcade.dev Rate Limits](https://apis.io/rate-limits/arcade-dev/arcade-dev-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Arcade Dev Finops](https://apis.io/finops/arcade-dev/arcade-dev-finops/)
+- [Arcade.dev Finops](https://apis.io/finops/arcade-dev/arcade-dev-finops/)
 
 ## Where to find this API
 
@@ -208,10 +216,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.arcade.dev/)
 - [Documentation](https://docs.arcade.dev)
 - [Getting started](https://docs.arcade.dev/home)
+- [API reference](https://www.arcade.dev/developers/)
 - [Pricing](https://arcade.dev/pricing)
 - [Changelog](https://docs.arcade.dev/home/release-notes)
 - [Blog](https://arcade.dev/blog)
+- [Security](https://docs.arcade.dev/en/resources/security-research-program)
+- [Terms of service](https://www.arcade.dev/terms-of-service/)
+- [Privacy policy](https://www.arcade.dev/privacy-policy)
 - [GitHub](https://github.com/ArcadeAI)
+- [Status](https://status.arcade.dev/)
 
 ## API Evangelist rating
 
